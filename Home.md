@@ -1,1 +1,7 @@
-Welcome to the Skinux wiki! This is where I'll put any follow-on information, such as how to get Google Drive to play nice with your system.
+Welcome to the Skinux wiki! In case you were wondering, `skinux` is short for Skinny Linux. It's been an idea of mine for a long time to have an extremely minial Linux installation and run absolutely everything in virtual machines. Since I had that idea  [_Qubes OS_](https://www.qubes-os.org/) has come along which is a fairly complete realization of my vision using the [_Xen hypervisor_](https://www.xenproject.org/) system.
+
+I'll be doing a lot more in this area with Linux containers, possibly in the form of [`systemd-nspawn`](https://wiki.archlinux.org/index.php/systemd-nspawn) as it's built into almost all distributions today. This would provide me with a similar setup to Qubes OS but it would be much more lightweight as there's no virtual machine overhead.
+
+But in the meantime this is my attempt at the most minimal graphical Linux system possible — using an established distribution, as opposed to opting for [_Alpine_](https://alpinelinux.org/) or something similarly limited — on top of which I can start to build containers for the packages I want to add to the system.
+
+It's an experient in isolation, keeping a base system in as pristine a state as possible whilst allowing the installation of software that would normally modify your base system with its various support files and configurations, not to mention its dependencies.
