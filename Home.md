@@ -1,3 +1,4 @@
+## Introduction
 Welcome to the Skinux wiki! In case you were wondering, `skinux` is short for Skinny Linux. It's been an idea of mine for a long time to have an extremely minimal Linux installation and run absolutely everything possible in virtual machines. Since I had that idea  [_Qubes OS_](https://www.qubes-os.org/) has come along, which is a fairly complete realisation of my vision using the [_Xen hypervisor_](https://www.xenproject.org/) system.
 
 I'll be doing a lot more in this area with Linux containers, possibly in the form of [`systemd-nspawn`](https://wiki.archlinux.org/index.php/systemd-nspawn) as it's built into almost all distributions today. This would provide me with a similar setup to Qubes OS but it would be much more lightweight as there's no virtual machine overhead.
@@ -6,10 +7,11 @@ But in the meantime this is my attempt at the most minimal graphical Linux syste
 
 It's an experiment in isolation, keeping a base system in as pristine a state as possible whilst allowing the installation of software that would normally modify your base system with its various support files and configurations, not to mention its dependencies.
 
+## `systemd-nspawn`
 It's quite easy to set up a standard `systemd-nspawn` container, albeit without a graphical interface. On Skinux, you can issue the following commands:
 
 ```
-export PROJECT=lllvm
+export PROJECT=test
 mkdir $PROJECT
 sudo pacstrap -i -c ./$PROJECT base --ignore linux base-devel
 sudo systemd-nspawn -b -D $PROJECT
