@@ -1,4 +1,3 @@
-# Install Arch Linux on a persistent USB flash drive
 This guide describes in detail how to go from a bare Arch Linux command prompt to a fully-functioning, albeit quite minimal graphical environment on a USB flash drive that can be plugged into any computer that supports booting from a USB device. If desired, this guide can also be used to  install Arch directly on a desktop or laptop machine with a few changes. This will be left as an exercise for the reader.
 
 ## Arch Linux
