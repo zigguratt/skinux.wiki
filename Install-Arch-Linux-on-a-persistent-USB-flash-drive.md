@@ -319,6 +319,3 @@ system-config-printer-applet &
 ```
 
 to the end of your `~/.config/openbox/autostart` file.
-
-## Conclusion
-Enjoy your new, lightweight, powerful, portable operating system! You just put a lot of work into setting it up. If you have any questions or issues I'll do my best to address them. I would love to hear of this being installed on non-Apple hardware, or of a successful reboot on a second system. I'm also very open to suggestions as to how this can be improved upon or corrected. Sadly, I probably won't entertain suggestions to change window managers or task bars. That can be decided upon after the fact by anyone who uses this guide. I would like this to be the most minimal system possible whilst still enjoying a full graphical workspace experience so any suggestions as to how to make it _more_ minimal are welcome.
