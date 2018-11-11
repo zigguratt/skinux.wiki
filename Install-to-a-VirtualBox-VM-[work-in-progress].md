@@ -1,8 +1,6 @@
 This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal Arch Linux graphical environment on a VirtualBox virtual machine.
 
 ## Getting started
-This process will illustrate the steps necessary to create and configure a fully-functioning Arch Linux graphical environment on a VirtualBox VM.
-
 To get started, you need to install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) if it isn't already available to you. The install process will differ between various operating systems. Describing the various processes is certainly beyond the scope of this guide. I will go forward with the assumption that you have VirtualBox available to you and that you know how to start the application. The rest of this guide should be common to all situations.
 
 Once you've written the Arch ISO, shut down your computer and insert both the Arch ISO USB flash drive and a large-capacity, blank USB flash drive into your machine. Start your computer and do whatever you need to do to get a boot menu. On Apple machines you hold down `alt/option` until you get a screen that lets you choose a boot device. USB drives appear here as orange slabs. Other machines need either `F2`, `F12` or something similar. It will usually tell you on the first screen, but it might time out quickly so read fast! Choose the Arch ISO USB device and continue the boot process. You'll end up at a very unfriendly-looking command prompt. We're ready to start the installation process.
