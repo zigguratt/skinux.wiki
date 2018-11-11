@@ -5,3 +5,7 @@ I'll be doing a lot more in this area with Linux containers, possibly in the for
 But in the meantime this is my attempt at the most minimal graphical Linux system possible — using an established distribution, as opposed to opting for [_Alpine_](https://alpinelinux.org/) or something similarly limited — on top of which I can start to build containers for the packages I want to add to the system.
 
 It's an experiment in isolation, keeping a base system in as pristine a state as possible whilst allowing the installation of software that would normally modify your base system with its various support files and configurations, not to mention its dependencies.
+
+Eventually there will be a fair number of pages on this wiki. To get instructions on how to install Skinux to various media, find the pages with titles that start with "Install to...". At the time of this writing there is only one:
+
+1. Install to USB Flash Drive
