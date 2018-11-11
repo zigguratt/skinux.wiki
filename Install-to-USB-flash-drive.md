@@ -1,4 +1,4 @@
-This guide describes in detail how to go from a bare Arch Linux command prompt to a fully-functioning, albeit quite minimal graphical environment on a USB flash drive that can be plugged into any computer that supports booting from a USB device. If desired, this guide can also be used to  install Arch directly on a desktop or laptop machine with a few changes. This will be left as an exercise for the reader.
+This guide describes in detail how to go from a bare Arch Linux command prompt to a fully-functioning, albeit quite minimal graphical environment on a USB flash drive that can be plugged into any computer that supports booting from a USB device.
 
 ## Arch Linux
 Arch Linux bills itself as
@@ -58,7 +58,7 @@ Once you've set up your partitions issue the `w` command to write the partition 
 ```
 
 ## Set up for `arch-chroot`
-I won't say much about `arch-chroot` except  that it drops you into a system that believes the directory into which you've been `chrooted` is the root of the filesystem. `chroot` = _change root_. This will allow you to continue setup as if you've booted into this system . First we need to mount our partitions so that they can be set up:
+I won't say much about `arch-chroot` except  that it drops you into a system that believes the directory into which you've been `chrooted` is the root of the filesystem. `chroot` = _change root_. This will allow you to continue setup as if you've booted into this system. First we need to mount our partitions so that they can be set up:
 ```
 # mount /dev/sdX3 /mnt
 # mkdir /mnt/boot
@@ -130,7 +130,7 @@ SystemMaxUse=16M
 ```
 
 ### Set the `ext4` partition to `noatime`
-The `noatime` flag will tell the filesystem not to record the last accessed date of a file. This reduces writes to the flash drive, extending its life. Edit the `fstab` file and change `relatime` to `noatime` in the line that contains `ext4`.
+The `noatime` flag will tell the filesystem not to record the last accessed time of a file. This reduces writes to the flash drive, extending its life. Edit the `fstab` file and change `relatime` to `noatime` in the line that contains `ext4`.
 ```
 # vi /etc/fstab
 ```
@@ -193,7 +193,7 @@ We'll use `git` to retrieve this very `skinux` repository:
 ```
 
 ### Install system software
-Now we'll use `pacman` again to install the system software. If you want to see what will be installed, take a look in `software.txt` before you start. This process takes a very long time in relative terms. Break out that puzzle you've been dying to do, or maybe read Lord of the Rings.
+Now we'll use `pacman` again to install the system software. If you want to see what will be installed, take a look in `software.txt` before you start. This process takes a very long time in relative terms. Break out that puzzle you've been dying to do, or maybe read _Lord of the Rings_.
 ```
 # pacman --noconfirm -S $(< software.txt)
 ```
