@@ -1,5 +1,3 @@
-# UNFINISHED: WORK IN PROGRESS
-
 This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal Arch Linux graphical environment on a VirtualBox virtual machine.
 
 ## Getting started
