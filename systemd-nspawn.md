@@ -3,7 +3,7 @@ It's quite easy to set up a standard `systemd-nspawn` container. On an Arch-base
 $ sudo pacman --noconfirm -S arch-install-scripts
 ```
 
-Once these are in place, you can issue the following commands, providing a container name for <name>:
+Once these are in place, you can issue the following commands, providing a container name for \<name\>:
 ```
 $ sudo su
 # export PROJECT='/var/lib/machines/<name>'
