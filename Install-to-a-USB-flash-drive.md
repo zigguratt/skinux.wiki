@@ -1,11 +1,5 @@
 This guide describes in detail how to go from a bare Arch Linux command prompt to a fully-functioning, albeit quite minimal graphical environment on a USB flash drive that can be plugged into any computer that supports booting from a USB device.
 
-## Arch Linux
-Arch Linux bills itself as
->a lightweight and flexible Linux® distribution that tries to Keep It Simple.
-
-Lightweight and flexible, yes. In spades. Simple? Not so much. But they can get away with saying that by defining _simplicity_ as "without unnecessary additions or modifications". Arch is a Linux distribution that doesn't hold your hand except by way of extensive documentation. It has many advantages, amongst which are the complete lack of bloatware and the rolling release model. You will never have to upgrade to a new version of Arch: simply execute `pacman -Syu` on occasion to update any software that has been modified since the last invocation of that command. Likewise, you'll never have software on your system that you didn't put there yourself.
-
 ## Getting started
 This guide will attempt to leave you with a USB flash drive that can act as your entire working system — one that is bootable on a variety of machines, including Apple laptops. I'm using this very setup on my early 2015 MacBook Pro with 16GB RAM. Of course, your mileage _will_ vary. Please let me know when you run into issues and I'll do my best to help.
 
