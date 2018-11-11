@@ -1,3 +1,5 @@
+# UNFINISHED: WORK IN PROGRESS
+
 This guide describes in detail how to go from a bare Arch Linux command prompt to a fully-functioning, albeit quite minimal graphical environment on a USB flash drive that can be plugged into any computer that supports booting from a USB device.
 
 ## Arch Linux
