@@ -6,10 +6,10 @@ $ sudo pacman --noconfirm -S arch-install-scripts
 Once these are in place, you can issue the following commands, providing a container name for \<name\>:
 ```
 $ sudo su
-# export PROJECT='/var/lib/machines/<name>'
-# mkdir -p $PROJECT
-# pacstrap -i -c $PROJECT base --ignore linux
-# systemd-nspawn -b -D $PROJECT
+# export NAME='/var/lib/machines/<name>'
+# mkdir -p $NAME
+# pacstrap -i -c $NAME base --ignore linux
+# systemd-nspawn -b -D $NAME
 ```
 
 This will boot the container as if it's an actual machine. You'll be left at a login prompt, at which point you log in as `root` with no password. Of course, the first things to do would be to create a new non-root user and disable root login.
