@@ -8,4 +8,4 @@ It's an experiment in isolation, keeping a base system in as pristine a state as
 
 Eventually there will be a fair number of pages on this wiki. For instructions on how to install Skinux to various media refer to the pages with titles that start with _Install to_. At the time of writing there is only one:
 
-1. [Install to USB flash drive](https://github.com/zigguratt/skinux/wiki/Install-to-USB-flash-drive)
+1. [Install to a USB flash drive](https://github.com/zigguratt/skinux/wiki/Install-to-a-USB-flash-drive)
