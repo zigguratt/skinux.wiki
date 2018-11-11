@@ -1,7 +1,7 @@
 This guide describes in detail how to go from a bare Arch Linux command prompt to a fully-functioning, albeit quite minimal graphical environment on a USB flash drive that can be plugged into any computer that supports booting from a USB device.
 
 ## Getting started
-Through this process we will attempt to leave you with a USB flash drive that can act as your entire working system — one that is bootable on a variety of machines, including Apple laptops. I'm using this very setup on my early 2015 MacBook Pro with 16GB RAM. Of course, your mileage _will_ vary. Please let me know when you run into issues and I'll do my best to help.
+Through this process we will attempt to leave you with a USB flash drive that can act as your entire working system — one that is bootable on a variety of machines, including Apple laptops. I'm using this very setup on my early 2015 MacBook Pro with 16GB RAM. Of course, your mileage _will_ vary.
 
 To get started, you need to download the latest [Arch ISO](https://www.archlinux.org/download/). Once you have the ISO file on your system you need to write it to a spare USB flash drive using something like [Etcher](https://etcher.io/), a cross-platform tool ideally suited for this task. This flash drive doesn't have to be very big; 8GB should be more than sufficient. I would highly recommend using USB 3-compatible flash drives and ports for this exercise. Your experience will be substandard with anything slower.
 
