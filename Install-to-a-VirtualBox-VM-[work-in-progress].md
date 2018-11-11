@@ -1,7 +1,7 @@
 This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal Arch Linux graphical environment on a VirtualBox virtual machine.
 
 ## Getting started
-This guide will illustrate the process of creating and configuring a fully-functioning Arch Linux graphical environment on a VirtualBox VM. Please let me know when you run into issues and I'll do my best to help.
+This process will illustrate the steps necessary to create and configure a fully-functioning Arch Linux graphical environment on a VirtualBox VM.
 
 To get started, you need to install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) if it isn't already available to you. The install process will differ between various operating systems. Describing the various processes is certainly beyond the scope of this guide. I will go forward with the assumption that you have VirtualBox available to you and that you know how to start the application. The rest of this guide should be common to all situations.
 
