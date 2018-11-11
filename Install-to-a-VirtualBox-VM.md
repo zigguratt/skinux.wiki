@@ -1,6 +1,6 @@
 # UNFINISHED: WORK IN PROGRESS
 
-This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal graphical environment on a VirtualBox virtual machine.
+This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal Arch Linux graphical environment on a VirtualBox virtual machine.
 
 ## Arch Linux
 Arch Linux bills itself as
@@ -9,9 +9,9 @@ Arch Linux bills itself as
 Lightweight and flexible, yes. In spades. Simple? Not so much. But they can get away with saying that by defining _simplicity_ as "without unnecessary additions or modifications". Arch is a Linux distribution that doesn't hold your hand except by way of extensive documentation. It has many advantages, amongst which are the complete lack of bloatware and the rolling release model. You will never have to upgrade to a new version of Arch: simply execute `pacman -Syu` on occasion to update any software that has been modified since the last invocation of that command. Likewise, you'll never have software on your system that you didn't put there yourself.
 
 ## Getting started
-This guide will attempt to leave you with a USB flash drive that can act as your entire working system — one that is bootable on a variety of machines, including Apple laptops. I'm using this very setup on my early 2015 MacBook Pro with 16GB RAM. Of course, your mileage _will_ vary. Please let me know when you run into issues and I'll do my best to help.
+This guide will illustrate the process of creating and configuring a fully-functioning Arch Linux graphical environment on a VirtualBox VM. Please let me know when you run into issues and I'll do my best to help.
 
-To get started, you need to download the latest [Arch ISO](https://www.archlinux.org/download/). Once you have the ISO file on your system you need to write it to a spare USB flash drive using something like [Etcher](https://etcher.io/), a cross-platform tool ideally suited for this task. This flash drive doesn't have to be very big; 8GB should be more than sufficient. I would highly recommend using USB 3-compatible flash drives and ports for this exercise. Your experience will be substandard with anything slower.
+To get started, you need to install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) if it isn't already available to you. The install process will differ between various operating systems. Describing the various processes is certainly beyond the scope of this guide. I will go forward with the assumption that you have VirtualBox available to you and that you know how to start the application. The rest of this guide should be common to all situations.
 
 Once you've written the Arch ISO, shut down your computer and insert both the Arch ISO USB flash drive and a large-capacity, blank USB flash drive into your machine. Start your computer and do whatever you need to do to get a boot menu. On Apple machines you hold down `alt/option` until you get a screen that lets you choose a boot device. USB drives appear here as orange slabs. Other machines need either `F2`, `F12` or something similar. It will usually tell you on the first screen, but it might time out quickly so read fast! Choose the Arch ISO USB device and continue the boot process. You'll end up at a very unfriendly-looking command prompt. We're ready to start the installation process.
 
