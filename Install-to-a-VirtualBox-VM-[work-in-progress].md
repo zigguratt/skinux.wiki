@@ -1,9 +1,14 @@
-This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal Arch Linux graphical environment on a VirtualBox virtual machine.
+This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal Arch Linux graphical environment in a VirtualBox virtual machine. This will give you the opportunity to try out Skinux without dedicating any hardware to it or even sacrificing a USB flash drive. The result will act almost identically to that of a bare metal install or indeed a USB-booted system.
 
 ## Getting started
-Before we start, you need to install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) if it isn't already available to you. The install process will differ wildly between various operating systems. Describing the various processes is certainly beyond the scope of this guide. I will go forward with the assumption that you have VirtualBox available to you and that you know how to start the application. The rest of this guide should be common to all situations.
+Before we start, you need to install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) if it isn't already available to you. The install process will vary wildly between various operating systems. Describing each processes is certainly beyond the scope of this guide. I will go forward with the assumption that you have VirtualBox available to you and that you know how to start the application. The rest of this guide should be common to all situations.
 
-Once you've written the Arch ISO, shut down your computer and insert both the Arch ISO USB flash drive and a large-capacity, blank USB flash drive into your machine. Start your computer and do whatever you need to do to get a boot menu. On Apple machines you hold down `alt/option` until you get a screen that lets you choose a boot device. USB drives appear here as orange slabs. Other machines need either `F2`, `F12` or something similar. It will usually tell you on the first screen, but it might time out quickly so read fast! Choose the Arch ISO USB device and continue the boot process. You'll end up at a very unfriendly-looking command prompt. We're ready to start the installation process.
+## Create the virtual machine
+Assuming a running VirtualBox, choose `Machine -> New` from the menu. In the resulting dialog box provide a name for your VM. Choose `Linux` and then `Arch Linux (64-bit)` from the following two dropdown menus and then click `Next >`. I usually assign 2048 MB of memory to a VM, but the choice is yours. On the next page choose `Create a virtual hard disk now` and click `Create`. Choosing `VDI (VirtualBox Disk Image)` and then `Dynamically allocated` on the next page will allow VirtualBox to start you with the smallest disk image possible and increase the size only as your needs increase. But the choice is yours. Next, it's safe to leave the name and disk size at their defaults. If this will be more than a Skinux test drive you may want a larger disk size. Click on `Create`.
+
+####################
+
+You'll end up at a very unfriendly-looking command prompt. We're ready to start the installation process.
 
 ## Set up the partitions
 I have to emphasize here that you need to be _very_ careful when choosing the device on which to install the system. Your machine's built-in drive will show up in the lists of available drives. _DO NOT CHOOSE IT!_ The `parted` utility gives the best descriptions of each storage device. Here is an example of partial output from `parted -l` on my current system:
