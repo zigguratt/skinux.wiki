@@ -29,4 +29,4 @@ $ sudo poweroff
 
 Both will shut down the container.
 
-Using an `nspawn` container like this allows you to install any software you like without polluting your base system. When you don't want to use the container anymore, just issue `sudo rm -rf $PROJECT` and it's all gone. This is the basis of what I want to do with graphical software as well. With the proper sharing of resources you can keep your base system clean and contain any system changes to a container.
+Using an `nspawn` container like this allows you to install any software you like without polluting your base system. When you don't want to use the container anymore, just issue `sudo rm -rf $NAME` and it's all gone. This is the basis of what I want to do with graphical software as well. With the proper sharing of resources you can keep your base system clean and contain any system changes to a container.
