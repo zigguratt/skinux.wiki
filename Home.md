@@ -6,6 +6,6 @@ But in the meantime this is my attempt at the most minimal graphical Linux syste
 
 It's an experiment in isolation, keeping a base system in as pristine a state as possible whilst allowing the installation of software that would normally modify your base system with its various support files and configurations, not to mention its dependencies.
 
-Eventually there will be a fair number of pages on this wiki. To get instructions on how to install Skinux to various media, find the pages with titles that start with "Install to...". At the time of this writing there is only one:
+Eventually there will be a fair number of pages on this wiki. To get instructions on how to install Skinux to various media, refer to the pages with titles that start with _Install to_. At the time of writing there is only one:
 
-1. Install to USB Flash Drive
+1. [Install to USB Flash Drive](https://github.com/zigguratt/skinux/wiki/Install-to-USB-flash-drive)
