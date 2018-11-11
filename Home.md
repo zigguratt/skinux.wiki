@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to the Skinux wiki! In case you were wondering, _Skinux_ is short for _Skinny Linux_. It's been an idea of mine for a long time to have an extremely minimal Linux installation and run absolutely everything possible in virtual machines. Since I had that idea  [_Qubes OS_](https://www.qubes-os.org/) has come along, which is a fairly complete realisation of my vision using the [_Xen hypervisor_](https://www.xenproject.org/) system.
+Welcome to the Skinux wiki! In case you were wondering, _Skinux_ is a contraction of _Skinny Linux_. It's been an idea of mine for a long time to have an extremely minimal Linux installation and run absolutely everything possible in virtual machines. Since I had that idea  [_Qubes OS_](https://www.qubes-os.org/) has come along, which is a fairly complete realisation of my vision using the [_Xen hypervisor_](https://www.xenproject.org/) system.
 
 I'll be doing a lot more in this area with Linux containers, possibly in the form of [`systemd-nspawn`](https://wiki.archlinux.org/index.php/systemd-nspawn) as it's built into almost all distributions today. This would provide me with a similar setup to Qubes OS but it would be much more lightweight as there's no virtual machine overhead.
 
