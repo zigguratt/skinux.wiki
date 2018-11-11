@@ -2,12 +2,6 @@
 
 This guide describes in detail how to create and configure a fully-functioning, albeit quite minimal Arch Linux graphical environment on a VirtualBox virtual machine.
 
-## Arch Linux
-Arch Linux bills itself as
->a lightweight and flexible Linux® distribution that tries to Keep It Simple.
-
-Lightweight and flexible, yes. In spades. Simple? Not so much. But they can get away with saying that by defining _simplicity_ as "without unnecessary additions or modifications". Arch is a Linux distribution that doesn't hold your hand except by way of extensive documentation. It has many advantages, amongst which are the complete lack of bloatware and the rolling release model. You will never have to upgrade to a new version of Arch: simply execute `pacman -Syu` on occasion to update any software that has been modified since the last invocation of that command. Likewise, you'll never have software on your system that you didn't put there yourself.
-
 ## Getting started
 This guide will illustrate the process of creating and configuring a fully-functioning Arch Linux graphical environment on a VirtualBox VM. Please let me know when you run into issues and I'll do my best to help.
 
