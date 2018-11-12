@@ -1,4 +1,4 @@
-It's quite easy to set up a standard `systemd-nspawn` container. On an Arch-based distribution you need the install scripts first:
+It's quite easy to set up a standard [`systemd-nspawn`](https://wiki.archlinux.org/index.php/Systemd-nspawn) container. On an Arch-based distribution you need the install scripts first:
 ```
 $ sudo pacman --noconfirm -S arch-install-scripts
 ```
