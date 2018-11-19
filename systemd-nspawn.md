@@ -12,8 +12,9 @@ $ sudo su
 # systemd-nspawn -b -D $NAME
 ```
 
-This will boot the container as if it's an actual machine. You'll be left at a login prompt, at which point you log in as `root` with no password. Of course, the first things to do would be to create a new non-root user and disable root login.
+This will boot the container as if it's an actual machine. You'll be left at a login prompt, at which point you log in as `root` with no password. Of course, the first things to do would be to create a new non-root user and disable root login. You'll need `sudo` installed to give elevated access to the new user.
 ```
+# pacman --noconfirm -S sudo
 # useradd -c "Regular User" -d /home/user -m -s /bin/bash user
 # echo "%user ALL=(ALL:ALL) ALL" > /etc/sudoers.d/user
 # chmod 440 /etc/sudoers.d/user
